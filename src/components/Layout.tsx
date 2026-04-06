@@ -24,14 +24,21 @@ export default function Layout() {
 
       {/* Sticky CTA */}
       {showCta && (
-        <div className="fixed bottom-6 right-6 z-40 animate-in slide-in-from-bottom-4 duration-300">
+        <div className="fixed bottom-6 right-6 z-40 flex flex-col gap-2">
           <Link
-            to="/contacts"
-            className="flex items-center gap-2 bg-orange-500 hover:bg-orange-600 text-white px-5 py-3 rounded-full shadow-lg font-semibold text-sm transition-colors"
+            to="/calculator"
+            className="flex items-center gap-2 bg-orange-500 hover:bg-orange-600 text-white px-4 py-3 rounded-full shadow-xl font-semibold text-sm transition-colors"
           >
             <Calculator className="w-4 h-4" />
-            Получить расчёт
+            Калькулятор
           </Link>
+          <a
+            href="tel:+74912995331"
+            className="flex items-center gap-2 bg-gray-900 hover:bg-gray-800 text-white px-4 py-3 rounded-full shadow-xl font-semibold text-sm transition-colors"
+          >
+            <span className="text-orange-400">📞</span>
+            Позвонить
+          </a>
         </div>
       )}
     </div>

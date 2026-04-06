@@ -6,6 +6,9 @@ import Prices from "@/pages/Prices";
 import Portfolio from "@/pages/Portfolio";
 import About from "@/pages/About";
 import Contacts from "@/pages/Contacts";
+import Calculator from "@/pages/Calculator";
+import Akcii from "@/pages/Akcii";
+import Reviews from "@/pages/Reviews";
 
 function App() {
   return (
@@ -18,6 +21,9 @@ function App() {
           <Route path="portfolio" element={<Portfolio />} />
           <Route path="about" element={<About />} />
           <Route path="contacts" element={<Contacts />} />
+          <Route path="calculator" element={<Calculator />} />
+          <Route path="akcii" element={<Akcii />} />
+          <Route path="reviews" element={<Reviews />} />
         </Route>
       </Routes>
     </BrowserRouter>
